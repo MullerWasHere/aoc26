@@ -17,9 +17,8 @@ int main(const int argc, char *argv[]) {
         return 1;
     }
 
-    long long id;
     std::unordered_map<long long, int> counts;
-    while (file >> id) {
+    for (long long id; file >> id;) {
         counts[id]++;
     }
 
